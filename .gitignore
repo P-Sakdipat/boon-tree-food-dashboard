@@ -1,0 +1,21 @@
+# Node / React
+frontend/node_modules/
+.npm
+dist-ssr/
+*.local
+
+# Python / Django
+backend_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+.env
+venv/
+env/
+.venv/
+
+# System Files
+.DS_Store
+Thumbs.db
